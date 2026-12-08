@@ -1,0 +1,24 @@
+# Publishes whatever in queue.json is due, via the Instagram Graph API. Secrets: IG_ACCESS_TOKEN, IG_USER_ID.
+name: publish
+on:
+  schedule: [{cron: '*/10 * * * *'}]
+  workflow_dispatch:
+concurrency: {group: publish, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install httpx
+      - id: pub
+        env: {IG_ACCESS_TOKEN: '${{ secrets.IG_ACCESS_TOKEN }}', IG_USER_ID: '${{ secrets.IG_USER_ID }}'}
+        run: |
+          [ -f queue.json ] || echo '[]' > queue.json
+          python tools/igapi.py run queue.json published.json || echo "failed=1" >> "$GITHUB_OUTPUT"
+      - name: Commit state
+        run: |
+          git config user.name bayaan-publisher; git config user.email noreply@users.noreply.github.com
+          git add published.json; git diff --cached --quiet || (git commit -m "publish state" && git pull --rebase -q && git push)
+      - if: steps.pub.outputs.failed
+        run: echo "::error::at least one post failed, see published.json" && exit 1
