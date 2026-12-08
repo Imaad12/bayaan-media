@@ -1,0 +1,117 @@
+[
+ {
+  "id": "W1209-1230",
+  "type": "STORY",
+  "at": "2026-12-09T12:30:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s1230.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-1345",
+  "type": "STORY",
+  "at": "2026-12-09T13:45:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s1345.mp4"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-1500",
+  "type": "POST",
+  "at": "2026-12-09T15:00:00+03:00",
+  "caption": "Are you open? The question homepages skip.\n\nSomeone checking an optician in Pune at night isn't comparing frames yet. She wants four answers, in this order: are you open, where exactly, what do you do, how do I reach you. When the first screen answers those, the rest of the page can wait.\n\nConcept work on a fictional optician, not a client project.\n\nSend this to the person who updates your website.\n\n#bayaanweb #Mumbai #Bengaluru #StartupIndia #DigitalIndia",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-1.png",
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-2.png",
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-3.png",
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-4.png",
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-5.png",
+   "https://imaad12.github.io/bayaan-media/p/W1209/k1500-6.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-1615",
+  "type": "STORY",
+  "at": "2026-12-09T16:15:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s1615.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-1730",
+  "type": "TRIAL_REEL",
+  "at": "2026-12-09T17:30:00+03:00",
+  "caption": "She glanced for one second. This is what stayed.\n\nWith the lights off, the homepage of a fictional dental clinic keeps three words glowing: Welcome. Excellence. Since 2009. That is the whole glance, and none of it books a check-up.\n\nWhich three words would still glow on yours? Write them below.\n\n#bayaanweb #الخبر #DammamBusiness #تصميم_مواقع #SaudiSMEs",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/t1730.mp4"
+  ],
+  "cover_url": null,
+  "live": false
+ },
+ {
+  "id": "W1209-1830",
+  "type": "STORY",
+  "at": "2026-12-09T18:30:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s1830.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "N11",
+  "type": "REEL",
+  "at": "2026-12-09T19:30:00+03:00",
+  "caption": "The most awaited release in Dhahran.\n\nأكثر إصدار منتظر في الظهران: سطر واحد يخبر العميل أنك مفتوح الآن.\n\nA customer looking up a shop at 9:52 pm usually wants one answer before anything else: are you open? On a lot of homepages that answer sits in a photo of the shop door, or nowhere at all.\n\nBasira Optics is a fictional business, concept work. Its rebuilt first screen says what it is, where it is, that it's open till 10 pm, and gives one WhatsApp button.\n\nComment PREMIERE and I'll open your homepage like a customer looking for one thing, and send you the line they're waiting to find on your first screen. Free.\n\n#bayaanweb #DammamBusiness #الخبر #SaudiSMEs #SaudiBusiness",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/N11/reel.mp4"
+  ],
+  "cover_url": "https://imaad12.github.io/bayaan-media/p/N11/cover.jpg",
+  "live": true
+ },
+ {
+  "id": "W1209-2030",
+  "type": "STORY",
+  "at": "2026-12-09T20:30:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s2030.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-2130",
+  "type": "STORY",
+  "at": "2026-12-09T21:30:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s2130.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1209-2230",
+  "type": "STORY",
+  "at": "2026-12-09T22:30:00+03:00",
+  "caption": null,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1209/s2230.png"
+  ],
+  "cover_url": null,
+  "live": true
+ }
+]
