@@ -93,5 +93,43 @@
   "status": "failed",
   "error": "Illegal header value b'Bearer '",
   "at": "2026-12-11T01:34:53.440462+00:00"
+ },
+ "W1211-1230": {
+  "status": "missed",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1320": {
+  "status": "missed",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1410": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1550": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1640": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1730": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "W1211-1820": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
+ },
+ "N13": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-11T17:08:50.535703+00:00"
  }
 }
