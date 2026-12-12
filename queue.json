@@ -626,5 +626,181 @@
   ],
   "cover_url": null,
   "live": true
+ },
+ {
+  "id": "W1213-1230",
+  "type": "STORY",
+  "at": "2026-12-13T12:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s1230.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-1320",
+  "type": "POST",
+  "at": "2026-12-13T13:20:00+03:00",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/q1320.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa",
+  "caption": "A customer in a hurry reads one line.\n\nالعميل المستعجل يقرأ سطرًا واحدًا.\n\nSomeone whose AC just stopped, or who needs a cake by tonight, doesn't read your About page. They read the first line on your homepage and decide. Make that line say what you do, where you are, and how to reach you.\n\nSend this to someone whose first line says \"Welcome\".\n\n#bayaanweb #DammamBusiness #الدمام #SaudiSMEs #ArabicWebsite"
+ },
+ {
+  "id": "W1213-1410",
+  "type": "STORY",
+  "at": "2026-12-13T14:10:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s1410.mp4"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-1500",
+  "type": "TRIAL_REEL",
+  "at": "2026-12-13T15:00:00+03:00",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/t1500.mp4"
+  ],
+  "cover_url": null,
+  "live": false,
+  "market": "ksa",
+  "caption": "Customers don't complain. They leave.\n\nالعملاء لا يشتكون. إنهم يغادرون فقط.\n\nA customer who can't find your hours, your number or whether you're open doesn't send feedback. She goes next door, and you never hear about it. Every question your homepage leaves open is a quiet goodbye.\n\nWardat Florist is a fictional business, concept work.\n\nWhich question does your homepage leave open? Tell me in the comments.\n\n#bayaanweb #KhobarBusiness #الدمام #WebsiteDesign #موقع_إلكتروني"
+ },
+ {
+  "id": "W1213-1550",
+  "type": "STORY",
+  "at": "2026-12-13T15:50:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s1550.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-1640",
+  "type": "POST",
+  "at": "2026-12-13T16:40:00+03:00",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-1.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-2.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-3.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-4.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-5.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-6.png",
+   "https://imaad12.github.io/bayaan-media/p/W1213/k1640-7.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "india",
+  "caption": "The note your customer never left.\n\nMost customers who can't get an answer from your homepage don't write to you. They just leave. These are the five questions they would have written down, with an example from a Pune bakery (fictional, concept work):\n\n1. Are you open right now?\n2. Where exactly are you?\n3. How do I reach you?\n4. What do you actually sell?\n5. Are you still running?\n\nSave this and check your homepage against it tonight.\n\n#bayaanweb #Kochi #Bengaluru #WebsiteDesign #WebDesignIndia"
+ },
+ {
+  "id": "W1213-1730",
+  "type": "STORY",
+  "at": "2026-12-13T17:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s1730.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-1820",
+  "type": "STORY",
+  "at": "2026-12-13T18:20:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s1820.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "N15",
+  "type": "REEL",
+  "at": "2026-12-13T19:30:00+03:00",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/N15/reel.mp4"
+  ],
+  "cover_url": "https://imaad12.github.io/bayaan-media/p/N15/cover.jpg",
+  "live": true,
+  "market": "ksa",
+  "caption": "It's December. Your homepage says Ramadan.\n\nنحن في ديسمبر، وموقعك ما زال يقول: رمضان كريم.\n\nThe banner went up in March. The calendar turned nine times. The page never did, and the \"Order your Ramadan trays\" button has been sold out since April.\n\nA customer who lands there today doesn't think \"they forgot to update it\". She thinks you closed. A homepage that says something about this week (today's hours, this week's bake, a way to message you) tells her you're still here.\n\nBait Al Tamr Bakery is a fictional business, concept work.\n\nComment TODAY and I'll open your website and check what it still says from months ago (a finished seasonal offer, old hours or details), and send you what to update. Free.\n\n#bayaanweb #DammamBusiness #الخبر #موقع_إلكتروني #SaudiSMEs"
+ },
+ {
+  "id": "W1213-2020",
+  "type": "STORY",
+  "at": "2026-12-13T20:20:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s2020.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-2100",
+  "type": "TRIAL_REEL",
+  "at": "2026-12-13T21:00:00+03:00",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/t2100.mp4"
+  ],
+  "cover_url": null,
+  "live": false,
+  "market": "ksa",
+  "caption": "Watch the word fall off.\n\nراقب الكلمة وهي تسقط.\n\n\"Fast. Modern. Easy.\" Every homepage says it. Put each word to a test on a phone (does it load fast, does it look current, is it easy to reach you) and see which ones are still standing. The words that fall off were never doing any work.\n\nSaffron Lane Café is a fictional business, concept work.\n\nPart of a daily series on websites that say it clearly. Follow for tomorrow's one.\n\n#bayaanweb #KhobarBusiness #الخبر #SaudiBusiness #موقع_إلكتروني"
+ },
+ {
+  "id": "W1213-2140",
+  "type": "STORY",
+  "at": "2026-12-13T21:40:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s2140.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-2220",
+  "type": "STORY",
+  "at": "2026-12-13T22:20:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s2220.png"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-2300",
+  "type": "STORY",
+  "at": "2026-12-13T23:00:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s2300.mp4"
+  ],
+  "cover_url": null,
+  "live": true
+ },
+ {
+  "id": "W1213-2340",
+  "type": "STORY",
+  "at": "2026-12-13T23:40:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1213/s2340.png"
+  ],
+  "cover_url": null,
+  "live": true
  }
 ]
