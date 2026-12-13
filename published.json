@@ -207,5 +207,30 @@
   "status": "failed",
   "error": "Illegal header value b'Bearer '",
   "at": "2026-12-13T00:39:53.277230+00:00"
+ },
+ "W1213-1230": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-13T13:55:30.359123+00:00"
+ },
+ "W1213-1320": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-13T13:55:30.359123+00:00"
+ },
+ "W1213-1410": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-13T13:55:30.359123+00:00"
+ },
+ "W1213-1550": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-13T13:55:30.359123+00:00"
+ },
+ "W1213-1640": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-13T13:55:30.359123+00:00"
  }
 }
