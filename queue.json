@@ -890,8 +890,9 @@
    "https://imaad12.github.io/bayaan-media/p/N16/reel.mp4"
   ],
   "cover_url": "https://imaad12.github.io/bayaan-media/p/N16/cover.jpg",
-  "live": true,
-  "market": "ksa"
+  "live": false,
+  "market": "ksa",
+  "note": "scheduled live via Metricool 466088861; Graph copy held to prevent a duplicate"
  },
  {
   "id": "W1214-2030",
