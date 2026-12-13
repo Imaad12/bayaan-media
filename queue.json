@@ -802,5 +802,131 @@
   ],
   "cover_url": null,
   "live": true
+ },
+ {
+  "id": "W1214-1230",
+  "type": "STORY",
+  "at": "2026-12-14T12:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s1230.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-1345",
+  "type": "STORY",
+  "at": "2026-12-14T13:45:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s1345.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-1500",
+  "type": "POST",
+  "at": "2026-12-14T15:00:00+03:00",
+  "caption": "Score your first line.\n\nThe first line on your homepage does more work than the rest of the page. Make it answer three things, with an example from an Ahmedabad tiffin service (fictional, concept work):\n\n1. What: \"Home-cooked Gujarati tiffins.\"\n2. When: \"Delivered by 12:30 pm, Monday to Saturday.\"\n3. Where: \"Navrangpura, Satellite and Bodakdev.\"\n4. Then one button: \"Order on WhatsApp.\"\n5. Score it: can a stranger tell what, when and where in two seconds?\n\nSave this for the next time you rewrite your homepage.\n\n#bayaanweb #Bengaluru #Mumbai #WebsiteDesign #DigitalIndia",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-1.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-2.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-3.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-4.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-5.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-6.png",
+   "https://imaad12.github.io/bayaan-media/p/W1214/k1500-7.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "india"
+ },
+ {
+  "id": "W1214-1615",
+  "type": "STORY",
+  "at": "2026-12-14T16:15:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s1615.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-1730",
+  "type": "TRIAL_REEL",
+  "at": "2026-12-14T17:30:00+03:00",
+  "caption": "Every page on this calendar tears. One thing doesn't.\n\nكل صفحات التقويم تُقطع، إلا شيئًا واحدًا لا يتغيّر.\n\nMarch, April, May… December. The months moved; the homepage banner still offers Ramadan trays. A customer reading it today assumes you closed.\n\nBait Al Tamr Bakery is a fictional business, concept work.\n\nSend this to a shop owner whose seasonal banner is still up.\n\n#bayaanweb #الدمام #الخبر #ArabicWebsite #تصميم_مواقع",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/t1730.mp4"
+  ],
+  "cover_url": null,
+  "live": false,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-1830",
+  "type": "STORY",
+  "at": "2026-12-14T18:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s1830.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "N16",
+  "type": "REEL",
+  "at": "2026-12-14T19:30:00+03:00",
+  "caption": "This line right here? 10/10.\n\nسطر واحد في صفحتك الرئيسية قد يستحق عشرة من عشرة.\n\n\"Welcome to our website\" tells a customer nothing. An auto-slider tells her less. \"Quality you can trust\" is what every shop says. One line that says what you do, when and where (\"Pickup tonight till 2 am · Al Khobar\") answers her before she scrolls.\n\nNadeef Laundry is a fictional business, concept work.\n\nComment TEN and I'll score the first line on your homepage out of ten and suggest one that says what you do, when and where. Free.\n\n#bayaanweb #الخبر #الدمام #SaudiSMEs #SaudiBusiness",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/N16/reel.mp4"
+  ],
+  "cover_url": "https://imaad12.github.io/bayaan-media/p/N16/cover.jpg",
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-2030",
+  "type": "STORY",
+  "at": "2026-12-14T20:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s2030.mp4"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-2130",
+  "type": "STORY",
+  "at": "2026-12-14T21:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s2130.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
+ },
+ {
+  "id": "W1214-2230",
+  "type": "STORY",
+  "at": "2026-12-14T22:30:00+03:00",
+  "caption": "",
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/W1214/s2230.png"
+  ],
+  "cover_url": null,
+  "live": true,
+  "market": "ksa"
  }
 ]
