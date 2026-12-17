@@ -304,5 +304,10 @@
   "status": "failed",
   "error": "Illegal header value b'Bearer '",
   "at": "2026-12-16T18:27:21.379022+00:00"
+ },
+ "N12-r1217": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-17T18:43:02.880048+00:00"
  }
 }
