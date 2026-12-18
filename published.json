@@ -309,5 +309,10 @@
   "status": "failed",
   "error": "Illegal header value b'Bearer '",
   "at": "2026-12-17T18:43:02.880048+00:00"
+ },
+ "N13-r1218": {
+  "status": "failed",
+  "error": "Illegal header value b'Bearer '",
+  "at": "2026-12-18T19:04:08.122788+00:00"
  }
 }
