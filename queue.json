@@ -1060,5 +1060,17 @@
   "cover_url": "https://imaad12.github.io/bayaan-media/p/N11/cover.jpg",
   "live": true,
   "market": "ksa"
+ },
+ {
+  "id": "N12-r1227",
+  "type": "REEL",
+  "at": "2026-12-27T19:30:00+03:00",
+  "live": true,
+  "media_urls": [
+   "https://imaad12.github.io/bayaan-media/p/N12/reel.mp4"
+  ],
+  "cover_url": "https://imaad12.github.io/bayaan-media/p/N12/cover.jpg",
+  "caption": "She ordered one answer. Look what arrived.\n\nطلبت إجابة واحدة: هل أنتم مفتوحون يوم الجمعة؟ فوصلها صندوق مليء بالحشو.\n\nThe answer was there. That's the problem: it was at the bottom, under Welcome, Our vision and Since 2009, in the footer's small print. Having the information isn't enough if a customer has to dig for it.\n\nLamaan Car Detailing is a fictional business, concept work. Its rebuilt first screen says what it does, where, Open Friday from 2 pm, and gives one WhatsApp button.\n\nComment UNBOX and I'll unpack your homepage like a customer looking for one answer, and send you what belongs on top of your first screen and what can go lower. Free.\n\n#bayaanweb #الدمام #الخبر #موقع_إلكتروني #SaudiBusiness",
+  "market": "ksa"
  }
 ]
